@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="QuestToolkit.Runtime.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="QuestToolkit.Tests.EditMode.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+</Solution>
